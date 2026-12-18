@@ -2,7 +2,7 @@
 
 Northern Illinois University · Mechanical Engineering · Senior design 2024–2025
 
-[Interactive project site](https://amitchy77.github.io/Final-Senior-Design-Project-2025/) · [Demo video](https://youtu.be/0eG_HPvna9Y) · [Team poster](CURE-Poster%2048X36.pptx) · [SolidWorks files](UR%20ROBOTish/)
+[Interactive project site](https://amitchy77.github.io/Final-Senior-Design-Project-2025/) · [Download interactive HTML](https://github.com/AmitChy77/Final-Senior-Design-Project-2025/raw/refs/heads/main/index.html) · [Demo video](https://youtu.be/0eG_HPvna9Y) · [Team poster](CURE-Poster%2048X36.pptx) · [SolidWorks files](UR%20ROBOTish/)
 
 <p align="center"><img src="docs/arm.webp" height="235" alt="Assembled prototype"> &nbsp; <img src="docs/cad.png" height="235" alt="CAD model"> &nbsp; <img src="docs/analysis.png" height="215" alt="ANSYS velocity analysis"></p>
 

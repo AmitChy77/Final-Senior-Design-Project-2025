@@ -59,3 +59,5 @@ figcaption{padding:14px 18px;min-height:64px}
 #bars div{display:grid;grid-template-columns:62px 1fr 56px;align-items:center;gap:14px;font-size:15px;margin:15px 0}
 #bars i{background:#eaecea;border-radius:4px;overflow:hidden}
 #bars b{display:block;background:var(--accent);height:10px}
+
+@media(max-width:360px){h1{font-size:39px}}
