@@ -1,49 +1,30 @@
-UR-ROBOTish: Six-Axis Robotic Arm
-Overview
-UR-ROBOTish is a six-axis robotic arm developed for a senior design project at Northern Illinois University (2024–2025). The project combines mechanical design, robotic control, and computer vision to perform color-based pick-and-place and object sorting. The arm was designed and assembled in SolidWorks, with Raspberry Pi–based PD position control used for joint positioning.
-Features
-- Six-axis articulated robotic arm designed in SolidWorks
-- Color-based object recognition and sorting
-- Pick-and-place manipulation using a robotic gripper
-- PD position control for joint movement
-- Raspberry Pi–based control system
-- Complete CAD assembly and part files included in the repository
-Hardware
-- Robot: Custom six-axis robotic arm
-- Mechanical design: SolidWorks assembly and components
-- Controller: Raspberry Pi
-- Actuation: Joint actuators and a gripper mechanism
-- Vision: Camera-based color recognition
-Software Stack
-- CAD: SolidWorks
-- Control: Proportional–Derivative (PD) position control
-- Computer vision: Color-based object detection
-- Main processing platform: Raspberry Pi
-Demo
-Click the image below to watch the robot demonstration on YouTube.
+# UR-ROBOTish · Vision-guided six-axis sorting arm
 
-Watch the full demonstration on YouTube
-Project Poster
-<!-- Export the poster PowerPoint to PNG and upload it as assets/poster-preview.png. -->
-[View the original project poster (PowerPoint)](CURE-Poster%2048X36.pptx)
-Mechanical Design (SolidWorks)
-The full robot-arm design, including assembly and component files, is stored in the UR ROBOTish folder.
+Northern Illinois University · Mechanical Engineering · Senior design 2024–2025
 
-[View the SolidWorks CAD files](UR%20ROBOTish/)
-<!-- Optional: Upload a SolidWorks assembly screenshot as assets/robot-arm.png, then uncomment:
-![SolidWorks assembly of UR-ROBOTish](assets/robot-arm.png)
--->
-To explore the design:
-1. Open the [`UR ROBOTish`](UR%20ROBOTish/) directory.
-2. Download the assembly and corresponding component files.
-3. Open the main assembly file in SolidWorks, keeping the referenced parts accessible.
-System Workflow
-1. Detect an object and identify its color.
-2. Select the corresponding sorting destination.
-3. Move the robotic arm toward the pick location.
-4. Grasp the object and transfer it to the target location.
-5. Release the object to complete the sorting task.
-Repository Contents
-- [`UR ROBOTish/`](UR%20ROBOTish/) — SolidWorks assembly and mechanical design files
-- [`CURE-Poster 48X36.pptx`](CURE-Poster%2048X36.pptx) — Senior design project poster
-- [`Senior Design Demo Video.mov`](Senior%20Design%20Demo%20Video.mov) — [Original demo video file](https://www.youtube.com/watch?v=0eG_HPvna9Y)
+[Interactive project site](https://amitchy77.github.io/Final-Senior-Design-Project-2025/) · [Demo video](https://youtu.be/0eG_HPvna9Y) · [Team poster](CURE-Poster%2048X36.pptx) · [SolidWorks files](UR%20ROBOTish/)
+
+<p align="center"><img src="docs/arm.webp" height="235" alt="Assembled prototype"> &nbsp; <img src="docs/cad.png" height="235" alt="CAD model"> &nbsp; <img src="docs/analysis.png" height="215" alt="ANSYS velocity analysis"></p>
+
+Our team built a six-axis arm that uses a wrist-mounted USB camera to locate and sort red, green and blue blocks. The prototype combines 3D-printed PLA links, a Raspberry Pi 4 and a Pololu Maestro servo controller.
+
+## How it works
+
+1. Capture and flip a camera frame, then convert it to HSV in OpenCV.
+2. Locate the colored block and calculate joint targets using inverse kinematics.
+3. Move the gripper to the block using PD position control, pick it up and transfer it to the selected destination.
+
+![Color segmentation examples](docs/blocks.png)
+
+## Tests
+
+- Color recognition was correct in 30 of 30 trials under optimal lighting. Red detection was sensitive to lighting and background.
+- We tested the assembled arm with a 500 g payload.
+- We measured individual servo angles with a protractor. The [poster](CURE-Poster%2048X36.pptx) reports the results and engineering analysis.
+
+## Explore the design
+
+Download the [CAD directory](UR%20ROBOTish/) with its assembly and part files together to preserve SolidWorks references. The [original demonstration](Senior%20Design%20Demo%20Video.mov) is also available in this repository.
+
+**Team** · Amit Chaudhary, Harshil Kaneria and Kenneth Kramer  
+**Faculty mentor** · Dr. Ji-Chul Ryu
