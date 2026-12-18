@@ -1,4 +1,4 @@
-# UR-ROBOTish · Vision-guided six-axis sorting arm
+# UR-ROBOTish · PD-controlled six-axis robotic arm
 
 Northern Illinois University · Mechanical Engineering · Senior design 2024–2025
 
@@ -6,13 +6,13 @@ Northern Illinois University · Mechanical Engineering · Senior design 2024–2
 
 <p align="center"><img src="docs/arm.webp" height="235" alt="Assembled prototype"> &nbsp; <img src="docs/cad.png" height="235" alt="CAD model"> &nbsp; <img src="docs/analysis.png" height="215" alt="ANSYS velocity analysis"></p>
 
-Our team built a six-axis arm that uses a wrist-mounted USB camera to locate and sort red, green and blue blocks. The prototype combines 3D-printed PLA links, a Raspberry Pi 4 and a Pololu Maestro servo controller.
+Our team built a six-axis robotic arm and implemented proportional–derivative (PD) joint position control. The prototype combines 3D-printed PLA links, a Raspberry Pi 4 and a Pololu Maestro servo controller.
 
-## How it works
+## Control and vision experiments
 
-1. Capture and flip a camera frame, then convert it to HSV in OpenCV.
-2. Locate the colored block and calculate joint targets using inverse kinematics.
-3. Move the gripper to the block using PD position control, pick it up and transfer it to the selected destination.
+We originally aimed to sort blocks using camera feedback. We switched to PD control for the final hardware demonstration. The Raspberry Pi ran the joint position controller and sent commands through the Pololu Maestro.
+
+We evaluated red, green and blue block recognition separately using OpenCV. The camera detections did not drive the arm. The original team poster describes the broader project goal.
 
 ![Color segmentation examples](docs/blocks.png)
 
